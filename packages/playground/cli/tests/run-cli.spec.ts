@@ -260,7 +260,7 @@ describe('run-cli', () => {
 				'symlinked-script'
 			);
 
-			mkdirSync( path.dirname( symlinkPath ), { recursive: true } );
+			mkdirSync(path.dirname(symlinkPath), { recursive: true });
 
 			try {
 				if (existsSync(symlinkPath)) {
